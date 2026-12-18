@@ -1,0 +1,20 @@
+{
+  "name": "hivejdbc",
+  "package": "hivejdbc",
+  "version": "1.0.0",
+  "title": "مكتبة hivejdbc للغة APL",
+  "description": "مكتبة hivejdbc للغة APL. كلمات عربية للغة APL تلف حزمة hivejdbc.",
+  "entry": "hivejdbc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hivejdbc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hivejdbc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hivejdbc"
+}
