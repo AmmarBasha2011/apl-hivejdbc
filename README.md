@@ -1,3 +1,5 @@
+Last updated: 2026-12-18
+
 # مكتبة hivejdbc للغة APL
 
 مكتبة hivejdbc للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `hivejdbc`.
